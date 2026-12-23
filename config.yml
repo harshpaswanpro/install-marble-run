@@ -1,0 +1,12 @@
+# Simulated launch of a new credit product. None of these numbers come from a real company.
+seed: 11
+stages: [Installed, Signed up, Finished KYC, Approved, Linked to UPI, First payment]
+channels:              # monthly spend in rupees, cost of one install, chance of passing each stage, still paying at day 60
+  Search ads:     {spend: 1500000, cpi: 90,  pass: [0.78, 0.62, 0.46, 0.85, 0.80], day60: 0.58}
+  Social video:   {spend: 1400000, cpi: 45,  pass: [0.60, 0.42, 0.30, 0.78, 0.66], day60: 0.41}
+  Creator codes:  {spend: 800000,  cpi: 70,  pass: [0.72, 0.58, 0.42, 0.84, 0.78], day60: 0.52}
+  Cashback apps:  {spend: 800000,  cpi: 22,  pass: [0.48, 0.30, 0.22, 0.70, 0.72], day60: 0.18}
+  Friend invites: {spend: 500000,  cpi: 110, pass: [0.88, 0.76, 0.55, 0.92, 0.88], day60: 0.66}
+fade: 0.75             # doubling a channel's spend brings 2^0.75 = 1.68 times the installs
+most_change: 0.5       # move no channel by more than half in one month
+peek_days: 28

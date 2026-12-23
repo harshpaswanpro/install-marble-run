@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Install marble run</title>
+<meta name="description" content="A 3D marble run where every marble is an app install. See which channels bring customers who pay, then move the budget.">
+<style>
+:root{--ink:#24313f;--soft:#566473;--go:#d9481c}*{box-sizing:border-box}body{margin:0;background:#ffe9d2;color:var(--ink);font:16px/1.45 "Trebuchet MS","Gill Sans",sans-serif}
+#stage{position:fixed;inset:0 0 0 410px}#gl{width:100%;height:100%;display:block;touch-action:none;cursor:grab}
+main{position:fixed;inset:0 auto 0 0;width:410px;overflow:auto;background:#fff;padding:22px 26px 28px}
+h1{font-size:31px;line-height:1.08;margin:0 0 10px;text-wrap:balance}h2{font-size:19px;margin:20px 0 4px}p{margin:0 0 10px}.soft,.lane span,#story{color:var(--soft);font-size:15px}
+.score{background:#24313f;color:#fff;border-radius:10px;padding:12px 16px;margin:12px 0}.score b{display:block;font-size:38px;line-height:1.05}
+button{font:inherit;font-weight:700;border:0;border-radius:8px;min-height:44px;padding:8px 14px;background:#fbe3cb;color:var(--ink);cursor:pointer}button:hover{background:#f6d2ae}.go{background:var(--go);color:#fff}.go:hover{background:#b83a13}:focus-visible{outline:3px solid #2f80ed;outline-offset:2px}
+.lane{display:grid;grid-template-columns:1fr auto;align-items:center;margin:9px 0}.lane button{justify-self:start;background:none;padding:0;min-height:32px;color:var(--ink)}.lane button::before{content:"";display:inline-block;width:14px;height:14px;border-radius:50%;background:var(--c);margin-right:8px;vertical-align:-1px}.lane button[aria-pressed=true]{text-decoration:underline;text-underline-offset:4px}.lane input,.lane span{grid-column:1/-1}input[type=range]{width:100%;height:28px;margin:0;accent-color:var(--c,#24313f)}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.bad{color:#b3261e;font-weight:700}label{display:grid;grid-template-columns:1fr auto}label input{grid-column:1/-1}details{margin-top:14px}summary{font-weight:700;cursor:pointer;min-height:32px}a{color:#1f5fbf}
+@media(max-width:760px){#stage{position:relative;inset:auto;height:54vh}main{position:static;width:auto}}
+</style></head><body>
+<div id="stage"><canvas id="gl" tabindex="0" aria-label="Five marble lanes, one for each advertising channel. Marbles drop out at five gates. Jars at the end show customers. The panel holds the same information."></canvas></div>
+<main><h1>Installs are cheap. Which ones become customers?</h1>
+<p class="soft">Every marble is about 100 app installs. At each gate, people who give up fall out. Move the budget and watch the jars.</p>
+<div class="score" aria-live="polite">Customers still paying at day 60 <b id="big"></b><span id="delta"></span></div>
+<p id="story"></p>
+<h2>Monthly budget</h2><p id="sum"></p><div id="lanes"></div>
+<div class="row"><button class="go" id="best">Find the best split</button><button id="reset">Back to today</button></div>
+<h2>Or fix a gate</h2><label for="kyc">More people finish KYC <b id="kycv">+0%</b><input id="kyc" type="range" min="0" max="30" value="0"></label>
+<details><summary>What is real and what is made up</summary><p class="soft">The launch is simulated: 100,116 made-up installs of a made-up credit product. The rates are guesses, not any company’s numbers. Extra spend is assumed to bring fewer installs each time: doubling it brings 1.68 times as many. Real channels must be tested. The project also studies one real test of 90,189 phone game players. <a href="https://github.com/harshpaswanpro/install-marble-run">See the method and code</a>.</p><p class="soft">A practice project by Harsh Paswan, not connected to any lender.</p></details></main>
+<!--APP--></body></html>

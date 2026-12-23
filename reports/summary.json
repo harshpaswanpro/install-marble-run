@@ -1,0 +1,85 @@
+{
+ "installs": 100116,
+ "spend": 5000000,
+ "first_payment": 6928,
+ "paying_day60": 3631,
+ "by_channel": [
+  {
+   "channel": "Friend invites",
+   "spend": 500000,
+   "installs": 4545,
+   "cost_per_install": 110.0,
+   "first_payment": 1372,
+   "cost_per_customer": 364.4,
+   "paying_day60": 915,
+   "cost_per_day60": 546.4
+  },
+  {
+   "channel": "Search ads",
+   "spend": 1500000,
+   "installs": 16667,
+   "cost_per_install": 90.0,
+   "first_payment": 2514,
+   "cost_per_customer": 596.7,
+   "paying_day60": 1423,
+   "cost_per_day60": 1054.1
+  },
+  {
+   "channel": "Creator codes",
+   "spend": 800000,
+   "installs": 11429,
+   "cost_per_install": 70.0,
+   "first_payment": 1286,
+   "cost_per_customer": 622.1,
+   "paying_day60": 681,
+   "cost_per_day60": 1174.7
+  },
+  {
+   "channel": "Social video",
+   "spend": 1400000,
+   "installs": 31111,
+   "cost_per_install": 45.0,
+   "first_payment": 1191,
+   "cost_per_customer": 1175.5,
+   "paying_day60": 500,
+   "cost_per_day60": 2800.0
+  },
+  {
+   "channel": "Cashback apps",
+   "spend": 800000,
+   "installs": 36364,
+   "cost_per_install": 22.0,
+   "first_payment": 565,
+   "cost_per_customer": 1415.9,
+   "paying_day60": 112,
+   "cost_per_day60": 7142.9
+  }
+ ],
+ "stage_pass_rates": [
+  0.614,
+  0.477,
+  0.37,
+  0.82,
+  0.778
+ ],
+ "best_split": {
+  "Friend invites": 750000,
+  "Search ads": 2250000,
+  "Creator codes": 900000,
+  "Social video": 700000,
+  "Cashback apps": 400000
+ },
+ "gain_from_moving_budget": 0.1778,
+ "gain_if_fade_differs": {
+  "0.5": 0.1067,
+  "0.6": 0.1337,
+  "0.75": 0.1778,
+  "0.9": 0.2263
+ },
+ "gain_if_kyc_passes_10pc_more": 0.1,
+ "same_split_direction_for_every_fade": true,
+ "false_winners": {
+  "look_every_day": 0.269,
+  "look_once_at_end": 0.048
+ }
+}

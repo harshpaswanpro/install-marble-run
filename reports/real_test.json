@@ -1,0 +1,22 @@
+{
+ "day_1": {
+  "early_gate": 0.4482,
+  "late_gate": 0.4423,
+  "gap_points": 0.59,
+  "range_points": [
+   -0.06,
+   1.24
+  ],
+  "p_value": 0.0744
+ },
+ "day_7": {
+  "early_gate": 0.1902,
+  "late_gate": 0.182,
+  "gap_points": 0.82,
+  "range_points": [
+   0.31,
+   1.33
+  ],
+  "p_value": 0.0016
+ }
+}
