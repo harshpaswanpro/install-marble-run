@@ -2,11 +2,11 @@
 
 **An app launches a credit product and buys installs from five channels. Which installs become customers, and where should next month's budget go?**
 
-A 3D marble run where every marble is about 100 installs. People who give up fall out at each gate.
+A wooden marble run in a 3D toy shop. Every marble is 100 installs. People who give up fall out at each gate.
 
 **[Open the live page](https://harshpaswanpro.github.io/install-marble-run/)**
 
-![Marbles rolling through five gates into jars](assets/run.png)
+![Five wooden marble runs on a yellow wall](assets/shop.jpg)
 
 > The launch is simulated: 100,116 made-up installs. The rates in [`config.yml`](config.yml) are guesses, not any company's numbers. The A/B test in part 4 is real.
 
@@ -24,9 +24,12 @@ A 3D marble run where every marble is about 100 installs. People who give up fal
 
 ## What you can do on the page
 
-- Pick a channel and follow its marbles
-- Move five budgets, or press "Find the best split"
-- Fix the KYC gate and compare that with moving money
+- **Split ₹50 lakh between five channels**, release the marbles and see which ones reach the jars
+- Press a channel name to see how many people are left after each step
+- Compare your split with the best one, or fix the KYC step and compare that with moving money
+
+![Marbles falling out at the gates](assets/rolling.jpg)
+![The best split](assets/best.jpg)
 
 ## What this does not show
 
