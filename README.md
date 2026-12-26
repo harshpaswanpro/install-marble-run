@@ -1,5 +1,7 @@
 # Install marble run
 
+> **Which app installs become customers?** The cheapest installs make the dearest customers: ₹7,143 each, against ₹546 from friend invites.
+
 **An app launches a credit product and buys installs from five channels. Which installs become customers, and where should next month's budget go?**
 
 A wooden marble run in a 3D toy shop. Every marble is 100 installs. People who give up fall out at each gate.
