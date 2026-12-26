@@ -50,3 +50,5 @@ pytest                                       # 7 tests, including that the page 
 The SQL is in [`src/marbles/queries.sql`](src/marbles/queries.sql). The real test data is the public Cookie Cats set, shared on Kaggle and GitHub. It is not stored here because I could not confirm its licence.
 
 The code is under the MIT License. This is a personal practice project, not connected to any lender.
+
+**[See all my projects](https://harshpaswanpro.github.io/)** in one room.
